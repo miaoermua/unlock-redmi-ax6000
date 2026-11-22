@@ -16,7 +16,7 @@ cd /tmp && curl --silent -O https://gitee.com/miaoermua/unlock-redmi-ax6000/raw/
 
 ## 详情
 
-博客: https://www.miaoer.xyz/posts/network/flash-redmi-ax6000
+博客: https://www.miaoer.net/posts/network/flash-redmi-ax6000
 
 视频: https://www.bilibili.com/video/BV1c24y1U79v
 
@@ -24,7 +24,7 @@ cd /tmp && curl --silent -O https://gitee.com/miaoermua/unlock-redmi-ax6000/raw/
 
 ## 感谢
 
-因为 hanwckf 删除了关于 20221201 版本的 UBOOT releases 所以这里保留了一份，后续有空会尝试最新的 UBOOT 并且编写为脚本方便安装使用。
+因为 hanwckf 删除了关于 20221201 版本的 UBOOT releases 所以这里保留了一份。
 
 @[ttimochan](https://github.com/ttimochan)
 

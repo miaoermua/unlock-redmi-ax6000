@@ -25,7 +25,7 @@ set_init(){
 uci_readly(){
     echo "Copyright ======================"
     echo ""
-    echo "Official blog: https://www.miaoer.xyz/posts/network/flash-redmi-ax6000"
+    echo "Official blog: https://www.miaoer.net/posts/network/flash-redmi-ax6000"
     echo "Read more at: miaoer.net"
     echo "================================"
     echo " "
